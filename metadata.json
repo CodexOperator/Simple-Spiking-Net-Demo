@@ -1,0 +1,5 @@
+{
+  "name": "SNN Visualizer: snnTorch Playground",
+  "description": "An interactive Spiking Neural Network (SNN) simulator inspired by snnTorch. Place neurons, configure synapses, and observe Leaky Integrate-and-Fire dynamics in real-time.",
+  "requestFramePermissions": []
+}
